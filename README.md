@@ -52,8 +52,8 @@ http://127.0.0.1:5000
 
 ## Screenshots
 
-### Dashboard
-![Dashboard](images/home.png)
+### Home page
+![Home](images/home.png)
 
 ### Add Student Page
 ![Add Student](images/add_student.png)
