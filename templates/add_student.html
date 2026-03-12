@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Add Student</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:linear-gradient(120deg,#8562aa,#5e0fa3);
+animation:fadeIn 0.7s ease;
+}
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+padding:15px 40px;
+background:#2f3640;
+color:white;
+}
+
+.navbar a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+}
+
+.navbar a:hover{
+color:#f1c40f;
+}
+
+form{
+width:400px;
+margin:auto;
+margin-top:80px;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+h2{
+text-align:center;
+}
+
+input{
+width:100%;
+padding:10px;
+margin:8px 0;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+button{
+width:100%;
+padding:12px;
+background:#914eba;
+color:white;
+border:none;
+border-radius:6px;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#ad66ce;
+transform:scale(1.03);
+}
+
+footer{
+text-align:center;
+margin-top:40px;
+color:#333;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="navbar">
+
+<h2><i class="fa-solid fa-graduation-cap"></i> Student Grade System</h2>
+
+<div>
+<a href="/"><i class="fa-solid fa-house"></i> Home</a>
+<a href="/add"><i class="fa-solid fa-user-plus"></i> Add Student</a>
+<a href="/report"><i class="fa-solid fa-chart-bar"></i> Reports</a>
+</div>
+
+</div>
+
+<form method="POST">
+
+<h2><i class="fa-solid fa-user-plus"></i> Add Student</h2>
+
+<input type="text" name="name" placeholder="Student Name" required>
+
+<input type="number" name="python" placeholder="Python Marks" required>
+
+<input type="number" name="maths" placeholder="Maths Marks" required>
+
+<input type="number" name="ai" placeholder="AI Marks" required>
+
+<input type="number" name="english" placeholder="English Marks" required>
+
+<input type="number" name="ds" placeholder="Data Structures Marks" required>
+
+<button type="submit">
+<i class="fa-solid fa-floppy-disk"></i> Save Student
+</button>
+
+</form>
+
+<footer>
+
+Student Grade System © 2026
+
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Student Reports</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+body{
+font-family:Arial;
+background:#f5f5f5;
+margin:0;
+animation:fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+.navbar{
+background:#2c3e50;
+color:white;
+padding:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.navbar a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+transition:0.3s;
+}
+
+.navbar a:hover{
+color:#f1c40f;
+}
+
+h2{
+text-align:center;
+margin-top:30px;
+}
+
+.search-box{
+text-align:center;
+margin-top:20px;
+}
+
+input{
+padding:8px;
+width:200px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+button{
+background:#3498db;
+color:white;
+border:none;
+padding:8px 12px;
+border-radius:5px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#2980b9;
+transform:scale(1.05);
+}
+
+table{
+width:90%;
+margin:auto;
+margin-top:40px;
+border-collapse:collapse;
+background:white;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+th{
+background:#1f3c88;
+color:white;
+padding:12px;
+}
+
+td{
+padding:10px;
+border-bottom:1px solid #ddd;
+text-align:center;
+}
+
+tr:hover{
+background:#f1f1f1;
+}
+
+.delete-btn{
+background:red;
+}
+
+.delete-btn:hover{
+background:#c0392b;
+}
+
+footer{
+text-align:center;
+margin-top:40px;
+color:#555;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="navbar">
+
+<h2><i class="fa-solid fa-graduation-cap"></i> Student Grade System</h2>
+
+<div>
+<a href="/"><i class="fa-solid fa-house"></i> Home</a>
+<a href="/add"><i class="fa-solid fa-user-plus"></i> Add Student</a>
+<a href="/report"><i class="fa-solid fa-chart-bar"></i> Reports</a>
+</div>
+
+</div>
+
+<h2><i class="fa-solid fa-chart-column"></i> Student Reports</h2>
+
+<div class="search-box">
+
+<form method="POST">
+
+<input type="text" name="search" placeholder="Search student name">
+
+<button type="submit">
+<i class="fa-solid fa-magnifying-glass"></i> Search
+</button>
+
+</form>
+
+</div>
+
+<table>
+
+<tr>
+
+<th><i class="fa-solid fa-user"></i> Name</th>
+<th>Python</th>
+<th>Maths</th>
+<th>AI</th>
+<th>English</th>
+<th>DS</th>
+<th>GPA</th>
+<th>Action</th>
+
+</tr>
+
+{% if students %}
+
+<!-- SORTING STUDENTS BY NAME -->
+
+{% for s,gpa in students|sort(attribute=1) %}
+
+<tr>
+
+<td>{{s[1]}}</td>
+<td>{{s[2]}}</td>
+<td>{{s[3]}}</td>
+<td>{{s[4]}}</td>
+<td>{{s[5]}}</td>
+<td>{{s[6]}}</td>
+<td>{{gpa}}</td>
+
+<td>
+<a href="/delete/{{s[0]}}">
+<button class="delete-btn">
+<i class="fa-solid fa-trash"></i> Delete
+</button>
+</a>
+</td>
+
+</tr>
+
+{% endfor %}
+
+{% else %}
+
+<tr>
+
+<td colspan="8">No Students Found</td>
+
+</tr>
+
+{% endif %}
+
+</table>
+
+<footer>
+
+Student Grade System © 2026
+
+</footer>
+
+</body>
+</html>

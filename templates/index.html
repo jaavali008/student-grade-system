@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Student Dashboard</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(135deg,#2b5876,#4e4376);
+color:white;
+animation:fadeIn 0.7s ease;
+}
+
+@keyframes fadeIn{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+padding:20px 40px;
+background:rgba(0,0,0,0.2);
+}
+
+.navbar a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.navbar a:hover{
+color:#f1c40f;
+}
+
+.hero{
+text-align:center;
+margin-top:100px;
+}
+
+.hero h1{
+font-size:48px;
+}
+
+.hero p{
+font-size:18px;
+opacity:0.8;
+}
+
+.dashboard{
+display:flex;
+justify-content:center;
+gap:40px;
+margin-top:60px;
+}
+
+.card{
+background:white;
+color:#333;
+padding:40px;
+width:220px;
+text-align:center;
+border-radius:12px;
+box-shadow:0 8px 20px rgba(0,0,0,0.3);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card a{
+display:inline-block;
+margin-top:10px;
+padding:10px 18px;
+background:#6c63ff;
+color:white;
+text-decoration:none;
+border-radius:6px;
+}
+
+.card a:hover{
+background:#574fd6;
+}
+
+footer{
+text-align:center;
+margin-top:80px;
+color:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="navbar">
+
+<h2><i class="fa-solid fa-graduation-cap"></i> Student Grade System</h2>
+
+<div>
+<a href="/"><i class="fa-solid fa-house"></i> Home</a>
+<a href="/add"><i class="fa-solid fa-user-plus"></i> Add Student</a>
+<a href="/report"><i class="fa-solid fa-chart-bar"></i> Reports</a>
+</div>
+
+</div>
+
+<div class="hero">
+
+<h1><i class="fa-solid fa-chart-line"></i> Student Grade Management System</h1>
+
+<p>Track student marks and calculate GPA easily.</p>
+
+</div>
+
+<div class="dashboard">
+
+<div class="card">
+
+<h3><i class="fa-solid fa-user-plus"></i> Add Student</h3>
+
+<p>Enter student marks</p>
+
+<a href="/add">Open</a>
+
+</div>
+
+<div class="card">
+
+<h3><i class="fa-solid fa-chart-bar"></i> View Reports</h3>
+
+<p>Check student records</p>
+
+<a href="/report">Open</a>
+
+</div>
+
+</div>
+
+<footer>
+
+Student Grade System © 2026
+
+</footer>
+
+</body>
+</html>
